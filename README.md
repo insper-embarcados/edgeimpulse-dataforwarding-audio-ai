@@ -1,1 +1,0 @@
-# edgeimpulse-dataforwarding-audio-ai
